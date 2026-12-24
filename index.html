@@ -5,6 +5,7 @@
   <meta charset="utf-8">
   <title>CLASSICAL JOURNEY</title>
   <link rel="stylesheet" href="stylesheet.css">
+  <link rel="stylesheet" href="quiz.css">
 </head>
 
 <body>
@@ -39,6 +40,41 @@
     </div>
   </section>
 </main>
+
+<section class="quiz" id="quiz">
+  <h2 class="quiz-title">この曲、聴いたことある？</h2>
+  <p class="quiz-lead">再生ボタンを押すだけ。知識はいりません。</p>
+  <div class="quiz-grid">
+    <article class="quiz-card" data-src="audio/unmei.mp3">
+      <button class="play" aria-label="再生">▶</button>
+      <p class="hint">ジャジャジャジャーン！で始まる、あの曲</p>
+      <div class="answer" hidden>
+        <p class="scene">📺 運動会・バラエティ番組・CM</p>
+        <p class="name">ベートーヴェン「運命」</p>
+      </div>
+      <button class="reveal">答えを見る</button>
+    </article>
+    <article class="quiz-card" data-src="audio/jupiter.mp3">
+      <button class="play" aria-label="再生">▶</button>
+      <p class="hint">卒業式やJ-POPのカバーで聴く、壮大なメロディ</p>
+      <div class="answer" hidden>
+        <p class="scene">🎓 卒業シーズン・ドラマ・CM</p>
+        <p class="name">ホルスト「木星」</p>
+      </div>
+      <button class="reveal">答えを見る</button>
+    </article>
+    <article class="quiz-card" data-src="audio/kleine.mp3">
+      <button class="play" aria-label="再生">▶</button>
+      <p class="hint">駅の発車メロディや、お店のBGMで流れる曲</p>
+      <div class="answer" hidden>
+        <p class="scene">🚉 駅・商業施設・着信音</p>
+        <p class="name">モーツァルト「アイネ・クライネ・ナハトムジーク」</p>
+      </div>
+      <button class="reveal">答えを見る</button>
+    </article>
+  </div>
+  <p class="quiz-note" hidden>音源ファイル（audio/ フォルダ）が見つかりません。</p>
+</section>
 
 <section class="scene-section">
   <h2 class="section-title">実は、こんな場面で聴いています</h2>
@@ -284,5 +320,24 @@
 <footer>
   <p>©︎ CLASSICAL JOURNEY</p>
 </footer>
+<script>
+(function(){
+  var cur=null, curBtn=null;
+  document.querySelectorAll('.quiz-card').forEach(function(card){
+    var play=card.querySelector('.play');
+    var audio=new Audio(card.dataset.src);
+    audio.addEventListener('ended',function(){play.textContent='▶';card.classList.remove('playing');});
+    audio.addEventListener('error',function(){document.querySelector('.quiz-note').hidden=false;});
+    play.addEventListener('click',function(){
+      if(cur&&cur!==audio){cur.pause();curBtn.textContent='▶';curBtn.parentNode.classList.remove('playing');}
+      if(audio.paused){audio.play().catch(function(){});play.textContent='❚❚';card.classList.add('playing');cur=audio;curBtn=play;}
+      else{audio.pause();play.textContent='▶';card.classList.remove('playing');}
+    });
+    card.querySelector('.reveal').addEventListener('click',function(e){
+      card.querySelector('.answer').hidden=false;e.target.hidden=true;
+    });
+  });
+})();
+</script>
 </body>
 </html>
