@@ -1,0 +1,164 @@
+body.zukan-page { background: #fffdf8; }
+
+.zukan-header {
+  padding: 20px 60px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid #e0d6c2;
+  background: #fff;
+}
+.zukan-header .logo h1 { margin: 0; font-size: 18px; letter-spacing: 2px; }
+.zukan-header .logo p { margin: 4px 0 0; font-size: 10px; }
+.zukan-header a { color: #1d2b4f; text-decoration: none; font-size: 13px; }
+.zukan-header a:hover { color: #9b5363; }
+
+.zukan-hero {
+  text-align: center;
+  padding: 64px 20px 32px;
+}
+.zukan-label { margin: 0; font-size: 12px; letter-spacing: 4px; color: #b49a6c; }
+.zukan-hero h2 { margin: 8px 0 12px; font-size: clamp(30px, 6vw, 46px); color: #1d2b4f; letter-spacing: 4px; }
+.zukan-hero .lead { margin: 0 auto; max-width: 560px; color: #555; }
+.zukan-count {
+  display: inline-block;
+  margin-top: 24px;
+  padding: 6px 20px;
+  border: 1px solid #b49a6c;
+  border-radius: 999px;
+  color: #1d2b4f;
+  font-size: 14px;
+}
+.zukan-count strong { color: #9b5363; font-size: 18px; }
+
+.zukan-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  justify-content: center;
+  max-width: 800px;
+  margin: 8px auto 32px;
+  padding: 0 20px;
+}
+.tag-btn {
+  font-family: inherit;
+  border: 1px solid #e0d6c2;
+  background: #fff;
+  color: #1d2b4f;
+  padding: 6px 16px;
+  border-radius: 999px;
+  font-size: 13px;
+  cursor: pointer;
+}
+.tag-btn:hover { border-color: #9b5363; }
+.tag-btn.on { background: #1d2b4f; color: #fff; border-color: #1d2b4f; }
+
+.zukan-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 22px;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 20px 80px;
+}
+
+.z-card {
+  position: relative;
+  font-family: inherit;
+  text-align: center;
+  padding: 0;
+  border: 1px solid #e0d6c2;
+  border-radius: 14px;
+  background: #fff;
+  overflow: hidden;
+  cursor: pointer;
+  transition: transform .2s, box-shadow .2s;
+}
+.z-card:hover { transform: translateY(-4px); box-shadow: 0 10px 22px rgba(29, 43, 79, .15); }
+.z-card.hidden { display: none; }
+.z-no {
+  position: absolute; top: 10px; left: 12px; z-index: 1;
+  font-size: 12px; letter-spacing: 1px; color: #fff;
+  text-shadow: 0 1px 3px rgba(0,0,0,.6);
+}
+.z-photo {
+  height: 220px;
+  background: #1d2b4f;
+  display: flex; align-items: center; justify-content: center;
+  overflow: hidden;
+}
+.z-photo img { width: 100%; height: 100%; object-fit: cover; object-position: top; transition: filter .4s; }
+.z-initial { font-size: 72px; color: #b49a6c; }
+.z-body { padding: 14px 12px 18px; }
+.z-name { margin: 0; font-size: 18px; color: #1d2b4f; }
+.z-copy { margin: 6px 0 0; font-size: 13px; color: #9b5363; font-weight: bold; }
+
+/* 未発見カードはシルエット */
+.z-card.locked .z-photo img { filter: brightness(0) contrast(1.2); }
+.z-card.locked .z-initial { color: #0d1530; }
+.z-card.locked .z-name { letter-spacing: 6px; }
+.z-card.locked .z-copy { color: #aaa; font-weight: normal; }
+.z-card.locked .z-photo::after {
+  content: "？";
+  position: absolute;
+  font-size: 64px;
+  color: rgba(180, 154, 108, .8);
+}
+.z-card.locked .z-photo { position: relative; }
+
+/* 詳細ダイアログ */
+.z-dialog {
+  width: min(680px, 94vw);
+  max-height: 90vh;
+  padding: 0;
+  border: 0;
+  border-radius: 16px;
+  background: #fffdf8;
+  color: #333;
+  font-family: "Yu Mincho","Hiragino Mincho ProN",serif;
+}
+.z-dialog::backdrop { background: rgba(13, 21, 48, .65); }
+.z-close {
+  position: absolute; top: 10px; right: 14px;
+  border: 0; background: none; font-size: 28px; color: #fff; cursor: pointer; z-index: 2;
+}
+.zd-top {
+  display: flex; gap: 20px; align-items: center;
+  padding: 28px 28px 22px;
+  background: #1d2b4f; color: #fff;
+}
+.zd-photo {
+  flex: 0 0 120px; height: 150px; border-radius: 10px; overflow: hidden;
+  background: #0d1530; display: flex; align-items: center; justify-content: center;
+}
+.zd-photo img { width: 100%; height: 100%; object-fit: cover; object-position: top; }
+.zd-photo .z-initial { font-size: 56px; }
+.zd-no { margin: 0; font-size: 12px; letter-spacing: 3px; color: #b49a6c; }
+.zd-name { margin: 2px 0; font-size: 26px; }
+.zd-en { margin: 0; font-size: 12px; color: #cfd5e6; }
+.zd-copy { margin: 10px 0 0; color: #f0d9a8; font-weight: bold; }
+.zd-body { padding: 22px 28px 28px; }
+
+.zd-stats { display: grid; grid-template-columns: 1fr 1fr; gap: 8px 24px; margin-bottom: 20px; }
+.zd-stat { display: flex; justify-content: space-between; font-size: 14px; }
+.zd-stat .stars { color: #b49a6c; letter-spacing: 2px; }
+.zd-stat .stars i { font-style: normal; color: #e0d6c2; }
+
+.zd-body h4 {
+  margin: 20px 0 8px; font-size: 15px; color: #9b5363;
+  border-left: 4px solid #b49a6c; padding-left: 10px;
+}
+.zd-body ul { margin: 0; padding-left: 20px; }
+.zd-body li { margin-bottom: 8px; }
+.zd-body .note { font-size: 12px; color: #888; margin-top: 4px; }
+.zd-scene {
+  margin-top: 18px; padding: 12px 16px; background: #fff6e8; border-radius: 10px; font-size: 14px;
+}
+.zd-tags { margin-top: 14px; display: flex; gap: 6px; flex-wrap: wrap; }
+.zd-tags span { font-size: 12px; padding: 3px 12px; border-radius: 999px; background: #1d2b4f; color: #fff; }
+
+@media (max-width: 560px) {
+  .zukan-header { padding: 16px 20px; }
+  .zd-top { flex-direction: column; text-align: center; }
+  .zd-stats { grid-template-columns: 1fr; }
+}

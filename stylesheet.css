@@ -4,9 +4,9 @@
 
 body {
   margin: 0;
-  color: #333;
-  font-family: "Yu Mincho","Hiragino Mincho ProN",serif;
-  background-color: #fff;
+  color: #1c2038;
+  font-family: "Hiragino Sans","Hiragino Kaku Gothic ProN","Yu Gothic","Meiryo",sans-serif;
+    background-color: #fff;
   line-height: 1.6;
 }
 
@@ -58,7 +58,7 @@ nav ul {
 }
 
 nav li {
-  font-size: 13px;
+  font-size: 14px;
 }
 
 .hero {
@@ -105,15 +105,15 @@ nav li {
 
 .hero-text h2 {
   margin: 0 0 20px;
-  font-size: 30px;
+  font-size: 34px;
   line-height: 1.5;
-  font-weight: normal;
+  font-weight: bold;
 }
 
 .hero-text p {
   margin: 0;
-  font-size: 13px;
-  line-height: 1.8;
+  font-size: 15px;
+  line-height: 1.9;
 }
 
 .hero button {
@@ -121,9 +121,13 @@ nav li {
   margin-top: 18px;
   padding: 15px 25px;
   border: none;
-  border-radius: 25px;
+  border-radius: 999px;
   color: white;
-  background-color: #9b5363;
+  background-color: #1c2038;
+  box-shadow: 0 6px 14px rgba(28, 32, 56, 0.25);
+  font-family: inherit;
+  font-size: 15px;
+  cursor: pointer;
 }
 
 .section-title{
@@ -131,14 +135,14 @@ nav li {
 }
 
 .scene-section {
-  background-color: #fffaf5;
+  background-color: #ffffff;
   padding: 40px 20px;
   text-align: center;
 }
 
 .section-title {
-  font-size: 20px;
-  color: #333;
+  font-size: 24px;
+  color: #4a3f3f;
   margin-bottom: 30px;
 }
 
@@ -164,11 +168,11 @@ nav li {
 
 .scene-card {
   background-color: #ffffff;
-  border-radius: 8px;
+  border-radius: 18px;
   padding: 10px;
   margin-bottom: 0;
   box-sizing: border-box;
-  box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+  box-shadow: 0 6px 16px rgba(28,32,56,0.10);
   flex: 1;
   max-width: 200px;
   text-align: center;
@@ -220,8 +224,8 @@ nav li {
   display: inline-block;
   padding: 14px 28px;
   color: white;
-  background-color: #9b5363;
-  border-radius: 20px;
+  background-color: #1c2038;
+  border-radius: 999px;
   text-decoration: none;
   cursor: pointer;
   line-height: 1.2;
@@ -229,14 +233,14 @@ nav li {
 
 .composer {
   padding: 50px 30px 25px;
-  background-color: #f9eeee;
+  background-color: #f1f5f2;
 }
 
 .composer h2 {
   margin: 0 0 25px;
   text-align: center;
-  font-size: 25px;
-  font-weight: normal;
+  font-size: 26px;
+  font-weight: bold;
 }
 
 .composer-list {
@@ -253,8 +257,9 @@ nav li {
   display: flex;
   gap: 10px;
   background-color: white;
-  border-radius: 5px;
+  border-radius: 18px;
   box-sizing: border-box;
+  box-shadow: 0 6px 16px rgba(28,32,56,0.10);
 }
 
 .composer-text {
@@ -275,19 +280,20 @@ nav li {
 .composer-card img {
   width: 80px;
   height: 145px;
+  border-radius: 12px;
   object-fit: cover; 
   flex-shrink: 0; 
 }
 
 .composer-card h3 {
   margin: 5px 0;
-  color: #80505b;
+  color: #1c2038;
   font-size: 16px;
 }
 
 .composer-card p {
   margin: 5px 0;
-  font-size: 11px;
+  font-size: 12px;
   line-height: 1.5;
 }
 
@@ -301,7 +307,7 @@ nav li {
 
 .journey {
   padding: 80px 0 40px;
-  background-color: #f5efe9;
+  background-color: #f1f5f2;
 }
 
 .journey-inner {
@@ -324,14 +330,14 @@ nav li {
   margin: 0 0 18px;
   font-size: 12px;
   letter-spacing: 0.25em;
-  color: #8b6e74;
+  color: #316a53;
 }
 
 .journey-heading h2 {
   margin: 0 0 18px;
   font-size: clamp(28px, 3vw, 46px);
   line-height: 1.4;
-  font-weight: normal;
+  font-weight: bold;
   color: #2b2b2b;
 }
 
@@ -356,10 +362,10 @@ nav li {
   inset: 0;
   background: linear-gradient(
     90deg,
-    rgba(245, 239, 233, 0.96) 0%,
-    rgba(245, 239, 233, 0.82) 16%,
-    rgba(245, 239, 233, 0.32) 30%,
-    rgba(245, 239, 233, 0) 42%
+    rgba(241, 245, 242, 0.96) 0%,
+    rgba(241, 245, 242, 0.82) 16%,
+    rgba(241, 245, 242, 0.32) 30%,
+    rgba(241, 245, 242, 0) 42%
   );
   z-index: 1;
   pointer-events: none;
@@ -383,18 +389,18 @@ nav li {
   margin: 0;
   padding: 14px 28px;
   color: #ffffff;
-  background-color: #9b5363;
+  background-color: #1c2038;
   border-radius: 999px;
   text-decoration: none;
   font-size: 14px;
   line-height: 1.2;
-  box-shadow: 0 8px 20px rgba(155, 83, 99, 0.2);
+  box-shadow: 0 8px 20px rgba(28, 32, 56, 0.2);
   transition: transform 0.2s ease, box-shadow 0.2s ease;
 }
 
 .all-cities:hover {
   transform: translateY(-1px);
-  box-shadow: 0 10px 24px rgba(155, 83, 99, 0.28);
+  box-shadow: 0 10px 24px rgba(28, 32, 56, 0.28);
 }
 
 .destination-cards {
@@ -410,9 +416,9 @@ nav li {
   flex: 1 1 0;
   min-width: 0;
   background-color: #ffffff;
-  border-radius: 8px;
+  border-radius: 18px;
   overflow: hidden;
-  box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+  box-shadow: 0 6px 16px rgba(28,32,56,0.10);
 }
 
 .travel-image {
@@ -436,7 +442,7 @@ nav li {
   margin: 0 0 6px;
   font-size: 11px;
   letter-spacing: 0.12em;
-  color: #8d6d75;
+  color: #316a53;
   line-height: 1.4;
 }
 
@@ -449,8 +455,8 @@ nav li {
 
 .travel-description {
   margin: 0 0 12px;
-  font-size: 12px;
-  line-height: 1.6;
+  font-size: 13px;
+  line-height: 1.7;
   color: #666666;
 }
 
@@ -466,10 +472,9 @@ nav li {
 }
 
 body {
-  font-family: 'Noto Serif JP','Georgia', 'Times New Roman', serif;
-  color: #333333;
-  line-height: 1.6px;
-  background-color: #f7f5f0;
+    color: #333333;
+  line-height: 1.8;
+  background-color: #ffffff;
 }
 
 .hero-section {
@@ -586,7 +591,7 @@ body {
 .last-message h2 {
   margin: 0;
   font-size: 24px;
-  font-weight: normal;
+  font-weight: bold;
   text-align: center;
   line-height: 1.6;
 }
@@ -602,9 +607,10 @@ body {
   margin-top: 20px;
   padding: 20px 40px;
   border: none;
-  border-radius: 25px;
+  border-radius: 999px;
   color: white;
-  background-color: #9b5363;
+  background-color: #1c2038;
+  font-family: inherit;
   cursor: pointer;
 }
 
@@ -625,3 +631,46 @@ footer {
 .clear {
   clear: left;
 }
+
+/* ===== iPhoneのClaude風: 深緑×紺×金のフラットなカード ===== */
+body { font-family: "Hiragino Sans","Hiragino Kaku Gothic ProN","Yu Gothic","Meiryo",sans-serif; color: #1c2038; background: #fff; line-height: 1.9; letter-spacing: .03em; }
+header { border-bottom: 0; }
+nav li:hover { color: #316a53; }
+
+.hero-text h2, .section-title, .composer h2, .journey-heading h2, .last-message h2, .quiz-title {
+  color: #1c2038; font-weight: 800; letter-spacing: .02em;
+}
+.eyebrow, .section-label { color: #316a53; font-weight: 700; letter-spacing: .2em; font-size: 12px; margin: 0 0 6px; text-align: center; }
+.journey-heading .section-label { text-align: left; }
+
+.scene-section, .composer, .journey { background: #f1f5f2; }
+
+/* カード: 枠線なし・影なし・角丸のフラット */
+.scene-card, .travel-card, .composer-card {
+  border: 0; box-shadow: none; border-radius: 14px; background: #fff; transition: transform .2s;
+}
+.scene-card:hover, .travel-card:hover, .composer-card:hover { transform: translateY(-3px); box-shadow: none; }
+.card-img, .travel-image img, .composer-card img { border-radius: 12px; }
+.card-title, .travel-content h3 { color: #1c2038; font-weight: 800; }
+.card-text, .travel-description { color: #4a4f66; }
+.city-en { color: #316a53; font-weight: 700; letter-spacing: .15em; }
+
+/* 作曲家カード: 画像 → 名前と年号 → 太字キャッチ → 本文 */
+.composer-card { width: 300px; min-height: 0; padding: 16px; flex-direction: column; gap: 0; }
+.composer-card img { width: 100%; height: 190px; object-position: top; background: #316a53; flex-shrink: 0; }
+.composer-text { padding-top: 14px; }
+.composer-card h3 { margin: 0 0 4px; font-size: 13px; font-weight: 500; color: #5a6075; letter-spacing: .05em; }
+.composer-card h3 small { margin-left: 10px; font-size: 13px; font-weight: 400; }
+.composer-card p:first-of-type { margin: 4px 0 8px; font-size: 18px; line-height: 1.5; font-weight: 800; color: #1c2038; }
+.composer-card p { font-size: 13px; line-height: 1.9; color: #4a4f66; }
+.composer-text .btn { margin-top: 14px; }
+
+/* ボタン: 紺の丸ボタン、ホバーで深緑 */
+.hero button, .more-button a, .all-cities, .last-message button {
+  background: #1c2038; box-shadow: none; font-weight: 700; letter-spacing: .08em; transition: background-color .2s;
+}
+.hero button:hover, .more-button a:hover, .all-cities:hover, .last-message button:hover { background: #316a53; transform: none; box-shadow: none; }
+.btn { border: 1px solid #1c2038; color: #1c2038; background: #fff; font-weight: 700; }
+.btn:hover { background: #316a53; border-color: #316a53; color: #fff; }
+
+footer { border-top: 0; text-align: center; }
