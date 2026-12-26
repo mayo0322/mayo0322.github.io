@@ -632,45 +632,100 @@ footer {
   clear: left;
 }
 
-/* ===== iPhoneのClaude風: 深緑×紺×金のフラットなカード ===== */
+/* ===== 変人図鑑ふう: 黄×紺×青の、フラットで少し笑えるデザイン ===== */
+.display { font-family: "Dela Gothic One","Hiragino Sans","Yu Gothic",sans-serif; font-weight: 400; letter-spacing: .02em; line-height: 1.35; }
 body { font-family: "Hiragino Sans","Hiragino Kaku Gothic ProN","Yu Gothic","Meiryo",sans-serif; color: #1c2038; background: #fff; line-height: 1.9; letter-spacing: .03em; }
-header { border-bottom: 0; }
-nav li:hover { color: #316a53; }
+.sp { display: none; }
 
-.hero-text h2, .section-title, .composer h2, .journey-heading h2, .last-message h2, .quiz-title {
-  color: #1c2038; font-weight: 800; letter-spacing: .02em;
+header { background: #f5c84f; border: 0; padding: 22px 60px; }
+.logo h1 { font-size: 20px; letter-spacing: .04em; }
+.logo p { font-size: 11px; font-weight: 700; }
+nav li { font-size: 14px; font-weight: 700; }
+nav a { text-decoration: underline; text-underline-offset: 4px; }
+nav li:hover { color: #2b4fd0; }
+
+/* ヒーロー */
+.hero-content { max-width: none; }
+.hero { background: #f5c84f; background-image: none; min-height: 0; padding: 70px 60px 0; }
+.hero::before { display: none; }
+.hero-text { flex: 0 1 760px; max-width: 760px; }
+.hero-text h2 { font-size: clamp(34px, 6vw, 68px); font-weight: 400; line-height: 1.35; color: #1c2038; margin: 0 0 28px; }
+.hero-text p { font-size: 16px; font-weight: 500; }
+.hero-actions { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 30px; }
+.btn-solid, .btn-line, .btn-yellow, .more-button a, .all-cities {
+  display: inline-block; padding: 16px 30px; border: 3px solid #1c2038; border-radius: 10px;
+  font-weight: 800; letter-spacing: .08em; text-decoration: none; font-size: 15px; line-height: 1.3;
+  transition: transform .15s, box-shadow .15s; box-shadow: none;
 }
-.eyebrow, .section-label { color: #316a53; font-weight: 700; letter-spacing: .2em; font-size: 12px; margin: 0 0 6px; text-align: center; }
+.btn-solid, .more-button a, .all-cities { background: #1c2038; color: #fff; }
+.btn-line { background: transparent; color: #1c2038; }
+.btn-yellow { background: #f5c84f; border-color: #f5c84f; color: #1c2038; }
+.btn-solid:hover, .btn-line:hover, .btn-yellow:hover, .more-button a:hover, .all-cities:hover { transform: translate(-2px,-2px); box-shadow: 4px 4px 0 #2b4fd0; background-color: inherit; }
+.btn-line:hover { background: #fff; }
+.more-button a:hover, .all-cities:hover { background: #1c2038; }
+.beans { height: 320px; margin: 60px -60px 0; background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='226' height='128' viewBox='0 0 226 128'%3E%3Cg fill='%234a2618'%3E%3Cellipse cx='36' cy='64' rx='26' ry='36' transform='rotate%28-22 36 64%29'/%3E%3Cellipse cx='150' cy='64' rx='26' ry='36' transform='rotate%2818 150 64%29'/%3E%3C/g%3E%3Cg fill='none' stroke='%23f5c84f' stroke-width='5' stroke-linecap='round'%3E%3Cpath d='M20 38Q44 62 24 92' transform='rotate%28-22 36 64%29'/%3E%3Cpath d='M134 38Q158 62 138 92' transform='rotate%2818 150 64%29'/%3E%3C/g%3E%3C/svg%3E") 24px 0/113px 64px repeat; background-size: 113px 64px; }
+.beans-caption { margin: 0 -60px; padding: 26px 60px 70px; font-weight: 700; }
+
+/* 見出し共通 */
+.eyebrow, .section-label { color: #2b4fd0; font-weight: 800; letter-spacing: .25em; font-size: 12px; margin: 0 0 8px; text-align: center; }
 .journey-heading .section-label { text-align: left; }
+.section-title, .composer h2, .quiz-title, .oddities h2, .journey-heading h2 { font-size: clamp(26px, 4vw, 40px); font-weight: 400; color: #1c2038; letter-spacing: .02em; }
+.oddities { padding: 90px 24px 80px; text-align: center; }
+.oddities h2 { margin: 0 0 16px; }
+.oddities-lead { max-width: 640px; margin: 0 auto 50px; font-weight: 500; }
 
-.scene-section, .composer, .journey { background: #f1f5f2; }
+/* 逸話カード */
+.odd-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 44px 32px; max-width: 1120px; margin: 0 auto 56px; text-align: left; }
+.odd-art svg { display: block; width: 100%; height: auto; border-radius: 12px; }
+.odd-meta { margin: 18px 0 4px; font-size: 14px; color: #5a6075; font-weight: 500; }
+.odd-meta span { margin-left: 12px; }
+.odd-card h3 { margin: 0 0 10px; font-size: 21px; line-height: 1.5; font-weight: 800; color: #1c2038; }
+.odd-card p:last-child { margin: 0; font-size: 14px; color: #3a3f58; line-height: 1.95; }
 
-/* カード: 枠線なし・影なし・角丸のフラット */
-.scene-card, .travel-card, .composer-card {
-  border: 0; box-shadow: none; border-radius: 14px; background: #fff; transition: transform .2s;
-}
+/* 各セクションの背景 */
+.scene-section { background: #c4d7ef; padding: 70px 20px; }
+.composer { background: #fdf0c4; padding: 70px 30px 40px; }
+.journey { background: #fff; }
+.journey-visual::before { background: linear-gradient(90deg, rgba(255,255,255,.96) 0%, rgba(255,255,255,.8) 16%, rgba(255,255,255,.3) 30%, rgba(255,255,255,0) 42%); }
+.card-container { flex-wrap: wrap; justify-content: center; }
+
+/* カード: 枠線なし・フラット・角丸 */
+.scene-card, .travel-card, .composer-card { border: 0; box-shadow: none; border-radius: 14px; background: #fff; transition: transform .15s; }
 .scene-card:hover, .travel-card:hover, .composer-card:hover { transform: translateY(-3px); box-shadow: none; }
 .card-img, .travel-image img, .composer-card img { border-radius: 12px; }
 .card-title, .travel-content h3 { color: #1c2038; font-weight: 800; }
-.card-text, .travel-description { color: #4a4f66; }
-.city-en { color: #316a53; font-weight: 700; letter-spacing: .15em; }
-
-/* 作曲家カード: 画像 → 名前と年号 → 太字キャッチ → 本文 */
+.card-text, .travel-description { color: #3a3f58; }
+.city-en { color: #2b4fd0; font-weight: 800; letter-spacing: .15em; }
 .composer-card { width: 300px; min-height: 0; padding: 16px; flex-direction: column; gap: 0; }
-.composer-card img { width: 100%; height: 190px; object-position: top; background: #316a53; flex-shrink: 0; }
+.composer-card img { width: 100%; height: 190px; object-position: top; background: #f5c84f; flex-shrink: 0; }
 .composer-text { padding-top: 14px; }
-.composer-card h3 { margin: 0 0 4px; font-size: 13px; font-weight: 500; color: #5a6075; letter-spacing: .05em; }
-.composer-card h3 small { margin-left: 10px; font-size: 13px; font-weight: 400; }
+.composer-card h3 { margin: 0 0 4px; font-size: 14px; font-weight: 500; color: #5a6075; }
+.composer-card h3 small { margin-left: 10px; font-size: 14px; font-weight: 400; }
 .composer-card p:first-of-type { margin: 4px 0 8px; font-size: 18px; line-height: 1.5; font-weight: 800; color: #1c2038; }
-.composer-card p { font-size: 13px; line-height: 1.9; color: #4a4f66; }
+.composer-card p { font-size: 13px; line-height: 1.9; color: #3a3f58; }
 .composer-text .btn { margin-top: 14px; }
+.btn { border: 3px solid #1c2038; border-radius: 10px; color: #1c2038; background: #fff; font-weight: 800; padding: 6px 14px; }
+.btn:hover { background: #f5c84f; color: #1c2038; border-color: #1c2038; }
 
-/* ボタン: 紺の丸ボタン、ホバーで深緑 */
-.hero button, .more-button a, .all-cities, .last-message button {
-  background: #1c2038; box-shadow: none; font-weight: 700; letter-spacing: .08em; transition: background-color .2s;
+/* 最後の青いバナー */
+.last-message { background: #2b4fd0; margin-top: 90px; padding: 90px 30px; min-height: 0; align-items: flex-start; max-width: none; }
+.last-message h2 { color: #fff; font-size: clamp(28px, 5vw, 48px); text-align: left; font-weight: 400; }
+.last-message p { color: #fff; text-align: left; font-weight: 500; }
+.last-message .btn-yellow { margin-top: 14px; }
+footer { text-align: left; padding: 36px 60px; border: 0; }
+footer .note { margin: 0 0 12px; color: #5a6075; font-size: 13px; }
+
+@media (max-width: 700px) {
+  header { padding: 18px 20px; flex-wrap: wrap; gap: 10px; }
+  nav ul { flex-wrap: wrap; gap: 6px 16px; }
+  .hero { padding: 40px 20px 0; }
+  .beans { margin: 40px -20px 0; height: 192px; }
+  .beans-caption { margin: 0 -20px; padding: 20px 20px 50px; }
+  .sp { display: inline; }
+  .last-message { padding: 60px 20px; }
+  footer { padding: 30px 20px; }
+  .journey-heading { position: static; padding: 0 20px 20px; }
+  .journey-inner { flex-direction: column; }
+  .destination-cards { flex-wrap: wrap; }
+  .travel-card { flex: 1 1 240px; }
 }
-.hero button:hover, .more-button a:hover, .all-cities:hover, .last-message button:hover { background: #316a53; transform: none; box-shadow: none; }
-.btn { border: 1px solid #1c2038; color: #1c2038; background: #fff; font-weight: 700; }
-.btn:hover { background: #316a53; border-color: #316a53; color: #fff; }
-
-footer { border-top: 0; text-align: center; }

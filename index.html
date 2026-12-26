@@ -4,6 +4,10 @@
 <head>
   <meta charset="utf-8">
   <title>CLASSICAL JOURNEY</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="stylesheet.css">
   <link rel="stylesheet" href="quiz.css">
 </head>
@@ -12,7 +16,7 @@
  
 <header>
   <div class="logo">
-    <h1>CLASSICAL JOURNEY</h1>
+    <h1 class="display">CLASSICAL JOURNEY</h1>
     <p>クラシック音楽の世界へ、ようこそ♪</p>
   </div>
 
@@ -31,19 +35,95 @@
   <section class="hero">
     <div class="hero-content">
       <div class="hero-text">
-        <h2>クラシックって、<br>実はもっと身近なんです♪</h2>
-        <p>CMやゲーム、テレビの中で、<br>気づかないうちに聴いているかも？</p>
-        <button>さっそく旅に出よう！
-          <span>→</span>
-        </button>
+        <h2 class="display">名曲の裏は、<br>だいたいおかしい。</h2>
+        <p>CMやゲームで聴いたあの曲。書いた人の素顔は、だいぶ愉快でした。むずかしい知識はいりません。笑いながら、どうぞ。</p>
+        <div class="hero-actions">
+          <a class="btn-solid" href="zukan.html">変人たちを見る</a>
+          <a class="btn-line" href="#quiz">この曲、聴いたことある？</a>
+        </div>
       </div>
     </div>
+    <div class="beans" aria-hidden="true"></div>
+    <p class="beans-caption">ベートーヴェンの朝の一杯分。毎回60粒、数えたそうです。</p>
   </section>
 </main>
 
+<section class="oddities">
+  <p class="eyebrow">STRANGE COMPOSERS</p>
+  <h2 class="display">天才たちの、<br class="sp">どうでもいい話</h2>
+  <p class="oddities-lead">名曲とは関係ない話を集めました。知らなくても困りません。でも、知ると曲がちょっと気になります。</p>
+  <div class="odd-grid">
+    <article class="odd-card">
+      <div class="odd-art"><svg viewBox="0 0 600 360" role="img" aria-hidden="true"><rect width="600" height="360" fill="#f5c84f"/>
+<path d="M250 78c-18 22 18 32 0 56M340 78c-18 22 18 32 0 56" fill="none" stroke="#1c2038" stroke-width="14" stroke-linecap="round"/>
+<path d="M395 200c32-6 54 14 54 40s-22 46-56 40" fill="none" stroke="#fff" stroke-width="26"/>
+<path d="M190 168V250Q190 322 295 322Q400 322 400 250V168Z" fill="#fff"/>
+<ellipse cx="295" cy="168" rx="105" ry="26" fill="#4a2618"/>
+<rect x="150" y="318" width="290" height="16" rx="8" fill="#1c2038"/>
+<ellipse cx="95" cy="305" rx="22" ry="32" fill="#4a2618" transform="rotate(30 95 305)"/>
+<ellipse cx="500" cy="290" rx="20" ry="28" fill="#4a2618" transform="rotate(20 500 290)"/>
+<ellipse cx="470" cy="322" rx="24" ry="17" fill="#4a2618" transform="rotate(-15 470 322)"/></svg></div>
+      <p class="odd-meta">ベートーヴェン<span>1770–1827</span></p>
+      <h3>コーヒー豆を毎回60粒数える男</h3>
+      <p>一杯につき、きっちり60粒。来客があっても自分で数えたと伝わります。ちなみに引っ越しは数十回。そちらは数えていなかったようです。</p>
+    </article>
+    <article class="odd-card">
+      <div class="odd-art"><svg viewBox="0 0 600 360" role="img" aria-hidden="true"><rect width="600" height="360" fill="#316a53"/><rect x="80" y="170" width="44" height="130" fill="#fff"/><rect x="99" y="146" width="6" height="24" fill="#1c2038"/><path d="M102 136c-12 -14 12 -24 0 -42" fill="none" stroke="#c4d7ef" stroke-width="7" stroke-linecap="round"/><rect x="170" y="135" width="44" height="165" fill="#fff"/><rect x="189" y="111" width="6" height="24" fill="#1c2038"/><path d="M192 101c-12 -14 12 -24 0 -42" fill="none" stroke="#c4d7ef" stroke-width="7" stroke-linecap="round"/><rect x="260" y="185" width="44" height="115" fill="#fff"/><rect x="279" y="161" width="6" height="24" fill="#1c2038"/><path d="M282 151c-12 -14 12 -24 0 -42" fill="none" stroke="#c4d7ef" stroke-width="7" stroke-linecap="round"/><rect x="350" y="150" width="44" height="150" fill="#fff"/><rect x="369" y="126" width="6" height="24" fill="#1c2038"/><path d="M372 130c-24 0 -28 -30 0 -72c28 42 24 72 0 72z" fill="#f5c84f"/><rect x="440" y="175" width="44" height="125" fill="#fff"/><rect x="459" y="151" width="6" height="24" fill="#1c2038"/><path d="M462 155c-24 0 -28 -30 0 -72c28 42 24 72 0 72z" fill="#f5c84f"/><rect x="50" y="296" width="500" height="18" rx="9" fill="#1c2038"/></svg></div>
+      <p class="odd-meta">ハイドン<span>1732–1809</span></p>
+      <h3>「帰りたい」を交響曲で伝えた上司</h3>
+      <p>宮廷の長期滞在で帰れない楽団員のため、演奏者が一人ずつ火を消して去っていく曲を作りました。主君は察して、帰宅を許したそうです。</p>
+    </article>
+    <article class="odd-card">
+      <div class="odd-art"><svg viewBox="0 0 600 360" role="img" aria-hidden="true"><rect width="600" height="360" fill="#2b4fd0"/>
+<circle cx="120" cy="95" r="24" fill="#fff"/><circle cx="185" cy="70" r="34" fill="#fff"/><circle cx="262" cy="55" r="40" fill="#fff"/>
+<path d="M122 190L132 128H170L180 190Z" fill="#1c2038"/>
+<rect x="105" y="180" width="230" height="105" rx="12" fill="#1c2038"/>
+<rect x="320" y="120" width="135" height="165" fill="#1c2038"/>
+<rect x="312" y="102" width="150" height="22" rx="6" fill="#f5c84f"/>
+<rect x="352" y="150" width="62" height="52" fill="#c4d7ef"/>
+<rect x="230" y="152" width="44" height="28" rx="10" fill="#f5c84f"/>
+<path d="M88 300L112 280H455V300Z" fill="#de5e40"/>
+<circle cx="150" cy="298" r="32" fill="#fff" stroke="#1c2038" stroke-width="13"/>
+<circle cx="238" cy="298" r="32" fill="#fff" stroke="#1c2038" stroke-width="13"/>
+<circle cx="390" cy="294" r="44" fill="#fff" stroke="#1c2038" stroke-width="13"/>
+<rect y="340" width="600" height="10" fill="#fff"/></svg></div>
+      <p class="odd-meta">ドヴォルザーク<span>1841–1904</span></p>
+      <h3>駅に通いつめた、筋金入りの鉄道好き</h3>
+      <p>機関車を見るために駅へ通い、列車の番号や時刻まで気にしていた人。「新世界より」の作曲家は、今でいう鉄オタでした。</p>
+    </article>
+    <article class="odd-card">
+      <div class="odd-art"><svg viewBox="0 0 600 360" role="img" aria-hidden="true"><rect width="600" height="360" fill="#edbcc8"/><rect x="36" y="62" width="528" height="16" rx="8" fill="#1c2038"/><rect x="84" y="76" width="6" height="26" fill="#1c2038"/><polygon points="56,142 87,114 118,142 118,312 56,312" fill="#753f26"/><polygon points="69,122 105,122 87,188" fill="#fff"/><circle cx="87" cy="226" r="6" fill="#f5c84f"/><circle cx="87" cy="256" r="6" fill="#f5c84f"/><rect x="155" y="76" width="6" height="26" fill="#1c2038"/><polygon points="127,142 158,114 189,142 189,312 127,312" fill="#753f26"/><polygon points="140,122 176,122 158,188" fill="#fff"/><circle cx="158" cy="226" r="6" fill="#f5c84f"/><circle cx="158" cy="256" r="6" fill="#f5c84f"/><rect x="226" y="76" width="6" height="26" fill="#1c2038"/><polygon points="198,142 229,114 260,142 260,312 198,312" fill="#753f26"/><polygon points="211,122 247,122 229,188" fill="#fff"/><circle cx="229" cy="226" r="6" fill="#f5c84f"/><circle cx="229" cy="256" r="6" fill="#f5c84f"/><rect x="297" y="76" width="6" height="26" fill="#1c2038"/><polygon points="269,142 300,114 331,142 331,312 269,312" fill="#753f26"/><polygon points="282,122 318,122 300,188" fill="#fff"/><circle cx="300" cy="226" r="6" fill="#f5c84f"/><circle cx="300" cy="256" r="6" fill="#f5c84f"/><rect x="368" y="76" width="6" height="26" fill="#1c2038"/><polygon points="340,142 371,114 402,142 402,312 340,312" fill="#753f26"/><polygon points="353,122 389,122 371,188" fill="#fff"/><circle cx="371" cy="226" r="6" fill="#f5c84f"/><circle cx="371" cy="256" r="6" fill="#f5c84f"/><rect x="439" y="76" width="6" height="26" fill="#1c2038"/><polygon points="411,142 442,114 473,142 473,312 411,312" fill="#753f26"/><polygon points="424,122 460,122 442,188" fill="#fff"/><circle cx="442" cy="226" r="6" fill="#f5c84f"/><circle cx="442" cy="256" r="6" fill="#f5c84f"/><rect x="510" y="76" width="6" height="26" fill="#1c2038"/><polygon points="482,142 513,114 544,142 544,312 482,312" fill="#753f26"/><polygon points="495,122 531,122 513,188" fill="#fff"/><circle cx="513" cy="226" r="6" fill="#f5c84f"/><circle cx="513" cy="256" r="6" fill="#f5c84f"/></svg></div>
+      <p class="odd-meta">サティ<span>1866–1925</span></p>
+      <h3>同じ服を7着まとめ買いした人</h3>
+      <p>気に入ったビロードのスーツを一度に7着。毎日同じ格好で歩き、「ビロードの紳士」と呼ばれました。服選びに悩む時間はゼロです。</p>
+    </article>
+    <article class="odd-card">
+      <div class="odd-art"><svg viewBox="0 0 600 360" role="img" aria-hidden="true"><rect width="600" height="360" fill="#de5e40"/>
+<path d="M76 70h12v60h12V70h12v60h12V70h12v72Q136 176 112 184V272a10 10 0 0 1 -20 0V184Q76 176 76 142Z" fill="#1c2038"/>
+<circle cx="300" cy="180" r="140" fill="#fff"/><circle cx="300" cy="180" r="98" fill="none" stroke="#edbcc8" stroke-width="7"/>
+<ellipse cx="300" cy="200" rx="72" ry="32" fill="#4a2618"/><rect x="228" y="176" width="144" height="24" fill="#753f26"/>
+<ellipse cx="300" cy="176" rx="72" ry="32" fill="#753f26"/><ellipse cx="300" cy="172" rx="36" ry="17" fill="#f5c84f"/>
+<circle cx="288" cy="168" r="8" fill="#1c2038"/><circle cx="314" cy="178" r="8" fill="#1c2038"/>
+<path d="M512 66Q552 96 546 170L526 170V274a10 10 0 0 1 -20 0V66Z" fill="#1c2038"/></svg></div>
+      <p class="odd-meta">ロッシーニ<span>1792–1868</span></p>
+      <h3>37歳でオペラをやめ、美食に生きる</h3>
+      <p>売れっ子の絶頂で、オペラの筆を置きました。その後は食を愛し、フォアグラとトリュフをのせた牛肉料理に今も名前が残っています。</p>
+    </article>
+    <article class="odd-card">
+      <div class="odd-art"><svg viewBox="0 0 600 360" role="img" aria-hidden="true"><rect width="600" height="360" fill="#c4d7ef"/><rect x="150" y="276" width="250" height="36" fill="#fff" stroke="#1c2038" stroke-width="7"/><rect x="160" y="236" width="250" height="36" fill="#fff" stroke="#1c2038" stroke-width="7"/><rect x="146" y="196" width="250" height="36" fill="#fff" stroke="#1c2038" stroke-width="7"/><rect x="166" y="156" width="250" height="36" fill="#fff" stroke="#1c2038" stroke-width="7"/><rect x="152" y="116" width="250" height="36" fill="#fff" stroke="#1c2038" stroke-width="7"/><rect x="158" y="76" width="250" height="36" fill="#fff" stroke="#1c2038" stroke-width="7"/><path d="M380 70Q410 22 478 24Q470 76 414 94Q382 92 380 70Z" fill="#2b4fd0"/><path d="M466 34L372 96" stroke="#1c2038" stroke-width="7" stroke-linecap="round"/>
+<rect x="100" y="316" width="400" height="16" rx="8" fill="#1c2038"/></svg></div>
+      <p class="odd-meta">ブラームス<span>1833–1897</span></p>
+      <h3>最初の交響曲に、約20年かける</h3>
+      <p>偉大すぎる先輩ベートーヴェンを意識して、書いては悩み、また悩む。完成したのは43歳でした。締切に追われる大人の味方です。</p>
+    </article>
+  </div>
+  <div class="more-button"><a href="zukan.html">図鑑でもっと見る</a></div>
+</section>
+
+
 <section class="quiz" id="quiz">
   <p class="eyebrow">QUIZ</p>
-  <h2 class="quiz-title">この曲、聴いたことある？</h2>
+  <h2 class="quiz-title display">この曲、聴いたことある？</h2>
   <p class="quiz-lead">再生ボタンを押すだけ。知識はいりません。</p>
   <div class="quiz-grid">
     <article class="quiz-card" data-src="audio/unmei.mp3">
@@ -79,7 +159,7 @@
 
 <section class="scene-section">
   <p class="eyebrow">EVERYDAY CLASSICS</p>
-  <h2 class="section-title">こんなところでも流れてるよ！</h2>
+  <h2 class="section-title display">こんなところでも流れてるよ！</h2>
   <div class="card-container">
     <div class="scene-card">
       <div class="card-header">
@@ -134,7 +214,7 @@
 
 <section class="composer">
   <p class="eyebrow">COMPOSERS</p>
-  <h2>作曲家って、実はこんな人！</h2>
+  <h2 class="display">作曲家って、<br class="sp">実はこんな人！</h2>
   <div class="composer-list">
     <div class="composer-card" id="bach">
       <img src="image/J.S.Bach.jpg" alt="バッハ">
@@ -222,7 +302,7 @@
   <div class="journey-inner">
     <div class="journey-heading">
       <p class="section-label">COMPOSER'S JOURNEY</p>
-      <h2>作曲家と巡る<br>ヨーロッパの旅</h2>
+      <h2 class="display">作曲家と巡る<br>ヨーロッパの旅</h2>
       <p class="journey-introduction">
         作曲家たちが暮らして、歩いて、<br>
         音楽を生み出した街へ。<br>
@@ -315,12 +395,13 @@
 
 
 <section class="last-message">
-  <h2>クラシックの世界は、すぐそこにあるよ。</h2>
-  <p>むずかしく考えなくて大丈夫。まずは気軽にのぞいてみませんか？</p>
-  <button>はじめての方へ</button>
+  <h2 class="display">あなたの推しは、<br>どの変人？</h2>
+  <p>図鑑のシルエットをタップすると、素顔が出てきます。</p>
+  <a class="btn-yellow" href="zukan.html">図鑑をひらく</a>
 </section>
 
 <footer>
+  <p class="note">古い逸話には、後世の脚色が混じるものもあります。「〜と伝わる」と書いたものは、そのつもりでお読みください。</p>
   <p>©︎ CLASSICAL JOURNEY</p>
 </footer>
 <script>
