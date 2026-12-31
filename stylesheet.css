@@ -1,5 +1,5 @@
 * { box-sizing: border-box; margin: 0; padding: 0; }
-:root { --ink: #1f2a3a; --mikan: #f28c28; --sea: #2f6fb3; --leaf: #4f8f4a; --cream: #fff6e5; }
+:root { --ink: #3d2a2e; --mikan: #e8913a; --sea: #5f87a8; --leaf: #4f8f4a; --cream: #fbf3ea; }
 body { font-family: "Hiragino Sans","Hiragino Kaku Gothic ProN","Yu Gothic","Meiryo",sans-serif; color: var(--ink); background: #fff; line-height: 1.9; letter-spacing: .03em; }
 img, svg { display: block; max-width: 100%; }
 .display { font-family: "Dela Gothic One","Hiragino Sans","Yu Gothic",sans-serif; font-weight: 400; line-height: 1.4; letter-spacing: .02em; }
@@ -30,27 +30,93 @@ section.colors { background: var(--cream); }
 .points { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 32px; max-width: 1000px; margin: 50px auto 0; text-align: left; }
 .point .num { display: inline-flex; align-items: center; justify-content: center; width: 52px; height: 52px; border-radius: 50%; background: var(--mikan); color: #fff; font-size: 22px; margin-bottom: 14px; }
 .point h3 { font-size: 19px; font-weight: 800; margin-bottom: 6px; }
-.point p { font-size: 14px; color: #3a4558; }
+.point p { font-size: 14px; color: #5a4448; }
 
 /* 色 */
 .color-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 28px; max-width: 1000px; margin: 50px auto 0; text-align: left; }
 .swatch { display: flex; align-items: flex-end; height: 150px; padding: 18px 20px; border-radius: 14px; font-size: 22px; box-shadow: inset 0 0 0 1px rgba(31,42,58,.08); }
-.color-card p { margin-top: 12px; font-size: 14px; color: #3a4558; }
+.color-card p { margin-top: 12px; font-size: 14px; color: #5a4448; }
 
 /* 服 */
 .item-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 40px 32px; max-width: 1000px; margin: 50px auto 0; text-align: left; }
 .item-art svg { width: 100%; height: auto; border-radius: 12px; }
 .item-card h3 { margin: 16px 0 4px; font-size: 20px; font-weight: 800; }
-.item-card p { font-size: 14px; color: #3a4558; }
+.item-card p { font-size: 14px; color: #5a4448; }
 
 /* 最後 */
 .closing { padding: 90px 24px; background: var(--sea); color: #fff; text-align: center; }
 .closing h2 { margin-bottom: 16px; }
 .closing p { font-weight: 500; }
-footer { padding: 30px 24px; text-align: center; font-size: 12px; color: #6b7385; }
+footer { padding: 30px 24px; text-align: center; font-size: 12px; color: #8a7478; }
 
 @media (max-width: 700px) {
   .hero { padding: 50px 20px; }
   .sp { display: inline; }
   section.concept, section.colors, section.items, .closing { padding: 64px 20px; }
 }
+
+/* ===== Himeliaのロゴに合わせて、やわらかく上品に ===== */
+:root { --rose: #c08088; }
+.display { font-family: "Hiragino Mincho ProN","Yu Mincho","Noto Serif JP",serif; font-weight: 600; letter-spacing: .06em; line-height: 1.5; }
+.eyebrow { color: var(--rose); letter-spacing: .3em; }
+.hero .logo { width: min(320px, 80%); margin: 0 0 8px -6px; mix-blend-mode: multiply; }
+.btn-solid, .btn-line { border-width: 1.5px; border-radius: 999px; font-weight: 700; }
+.btn-solid:hover, .btn-line:hover { transform: translateY(-2px); box-shadow: none; }
+.btn-solid:hover { background: var(--rose); border-color: var(--rose); }
+.point .num { background: var(--rose); font-weight: 600; }
+section.colors { background: #fbf3ea; }
+.closing { background: #4a2d32; color: #fbf3ea; }
+
+/* ===== 上品に: 余白・極細の線・淡い色 ===== */
+body { font-weight: 400; color: #4a3a3d; letter-spacing: .06em; line-height: 2; }
+.display { font-weight: 400; letter-spacing: .14em; line-height: 1.7; }
+h2 { font-size: clamp(24px, 3.4vw, 34px); }
+.eyebrow { font-size: 11px; font-weight: 500; letter-spacing: .4em; text-transform: uppercase; }
+.section-lead { font-weight: 400; color: #6b5659; }
+
+.hero { display: block; padding: 90px 24px 110px; text-align: center; background: #faf5ee; }
+.hero-text { max-width: 640px; margin: 0 auto; }
+.hero .logo { width: min(420px, 82%); margin: 0 auto 10px; }
+.hero h1 { font-size: clamp(22px, 3.2vw, 30px); margin: 8px 0 22px; letter-spacing: .2em; }
+.hero .lead { font-weight: 400; color: #6b5659; }
+.hero-actions { justify-content: center; }
+.hero-art { max-width: 760px; margin: 64px auto 0; }
+.hero-art svg { border-radius: 2px; }
+
+.btn-solid, .btn-line { border-width: 1px; border-radius: 0; padding: 15px 38px; font-size: 12px; font-weight: 500; letter-spacing: .25em; }
+.btn-solid { background: #3d2a2e; }
+.btn-solid:hover { background: #c08088; border-color: #c08088; }
+
+section.concept, section.colors, section.items { padding: 120px 24px; }
+section.colors { background: #faf5ee; }
+.points { gap: 48px; }
+.point { text-align: center; }
+.point .num { width: auto; height: auto; background: none; color: #c08088; font-size: 28px; border-radius: 0; margin-bottom: 6px; }
+.point h3 { font-size: 16px; font-weight: 500; letter-spacing: .12em; }
+.point p { color: #6b5659; }
+
+.swatch { border-radius: 2px; box-shadow: none; height: 170px; font-size: 17px; letter-spacing: .15em; }
+.swatch span { font-family: "Hiragino Mincho ProN","Yu Mincho",serif; }
+.color-card p { color: #6b5659; font-size: 13px; }
+.item-art svg { border-radius: 2px; }
+.item-card h3 { font-weight: 500; letter-spacing: .15em; font-size: 16px; }
+.item-card p { color: #6b5659; font-size: 13px; }
+
+.closing { padding: 120px 24px; }
+.closing p { font-weight: 400; }
+footer { padding: 40px 24px 60px; letter-spacing: .2em; }
+
+/* ===== 試作: みかんの花のブラウス ===== */
+.feature { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 48px 72px; padding: 120px 24px; background: #fff; }
+.feature-art { position: relative; flex: 1 1 360px; max-width: 460px; }
+.feature-art > svg { width: 100%; height: auto; border-radius: 2px; }
+.zoom { position: absolute; right: -28px; bottom: -28px; width: 38%; filter: drop-shadow(0 6px 14px rgba(61,42,46,.18)); }
+.zoom svg { width: 100%; height: auto; }
+.feature-text { flex: 1 1 340px; max-width: 460px; }
+.feature-text h2 { margin: 6px 0 24px; }
+.feature-text p { color: #6b5659; margin-bottom: 14px; }
+.spec { margin-top: 28px; border-top: 1px solid #e6dcd0; }
+.spec div { display: flex; gap: 20px; padding: 12px 0; border-bottom: 1px solid #e6dcd0; font-size: 13px; }
+.spec dt { flex: 0 0 64px; color: #c08088; letter-spacing: .15em; }
+.spec dd { color: #4a3a3d; }
+@media (max-width: 700px) { .feature { padding: 70px 20px; } .zoom { right: -8px; } }
